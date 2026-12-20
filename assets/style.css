@@ -1,6 +1,6 @@
 :root{--ink:#161614;--mut:#6d6d66;--line:#e1e1da;--bg:#fbfbf8;--card:#fff;--acc:#1f4f8a;--acc2:#9a5a12;--take:#f3f1e8}
 *{box-sizing:border-box}
-html{-webkit-text-size-adjust:100%}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
 body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Hiragino Sans GB','Noto Sans SC','Microsoft YaHei',sans-serif;font-size:17px;line-height:1.85;-webkit-font-smoothing:antialiased}
 a{color:inherit}
 .wrap{max-width:680px;margin:0 auto;padding:0 20px}
@@ -18,14 +18,17 @@ h2.day{font-size:14px;color:var(--mut);font-weight:600;margin:30px 0 10px;paddin
 .tag.am{color:var(--acc);background:#e8eef6}
 .tag.pm{color:var(--acc2);background:#f6eee3}
 .tag .t{font-weight:400;opacity:.8;margin-left:4px}
-.item h3{font-size:19px;line-height:1.45;margin:0 0 6px;font-weight:650}
+.item h3{font-size:19px;line-height:1.45;margin:0 0 4px;font-weight:650}
 .item p{margin:0;color:var(--mut);font-size:14.5px;line-height:1.65}
+.item .ten{color:#3a3a36;font-size:14.5px;margin:0 0 6px}
 .item .mod{font-size:12.5px;color:var(--mut);margin-top:8px}
 /* post */
 .meta{padding-top:26px;display:flex;flex-wrap:wrap;gap:8px;align-items:center;color:var(--mut);font-size:13.5px}
 h1{font-size:27px;line-height:1.4;margin:12px 0 8px;font-weight:700;letter-spacing:.005em}
 .deck{color:var(--mut);font-size:16px;line-height:1.7;margin:0 0 18px}
-.modline{font-size:13.5px;color:var(--mut);border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:8px 0;margin:0 0 22px}
+.modline{font-size:13.5px;color:var(--mut);border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:8px 0;margin:0 0 14px}
+.jump{font-size:13.5px;margin:0 0 18px}
+.jump a{color:var(--acc);text-decoration:none}
 .body p{margin:0 0 1.15em;text-align:justify}
 .box{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin:26px 0}
 .box h2,.take h2,.src h2,.qs h2{font-size:14px;letter-spacing:.06em;margin:0 0 8px;font-weight:650;color:var(--mut)}
@@ -43,13 +46,34 @@ table.kv td:last-child{text-align:right;font-variant-numeric:tabular-nums;font-w
 .qs dd{margin:2px 0 0;color:#33332f}
 .src{margin:28px 0;font-size:14px;line-height:1.7}
 .src ol{padding-left:20px;margin:0}
-.src li{margin-bottom:6px}
-.src a{color:var(--acc);word-break:break-all}
+.src li{margin-bottom:8px}
+.src a{color:var(--acc);word-break:break-word}
+.src .mt{color:var(--mut)}
 .echo{font-size:14px;color:var(--mut);margin:22px 0}
 .echo a{color:var(--acc)}
 .pn{display:flex;justify-content:space-between;gap:16px;border-top:1px solid var(--line);padding-top:16px;margin-top:30px;font-size:14px}
 .pn a{text-decoration:none;color:var(--acc);max-width:48%}
 .pn .r{text-align:right;margin-left:auto}
+.fw{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--acc);border-radius:10px;padding:14px 16px;margin:0 0 24px}
+.fw h2,.rel h2{font-size:14px;letter-spacing:.04em;margin:0 0 8px;font-weight:650;color:var(--mut)}
+.fw ol{margin:0;padding-left:22px;font-size:15px;line-height:1.6}
+.fw li{padding:3px 0}
+.fw li.today{font-weight:700}
+.fw li.done{color:var(--mut)}
+.mk{display:inline-block;font-size:11.5px;font-weight:600;border-radius:999px;padding:0 7px;margin-left:6px;vertical-align:1px;letter-spacing:.02em}
+.mk.today{background:var(--acc);color:#fff}
+.mk.done{background:#e6efe6;color:#2f6b3a}
+.fw .legend{font-size:12.5px;color:var(--mut);margin:8px 0 0;line-height:1.6}
+.rel{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin:26px 0}
+.rel h3{font-size:14.5px;margin:10px 0 4px}
+.rel ul{margin:0;padding-left:20px;font-size:15.5px;line-height:1.7}
+.rel li{margin-bottom:6px}
+.lang{display:flex;align-items:center;gap:12px;margin:40px 0 18px;color:var(--mut);font-size:13px;letter-spacing:.12em;text-transform:uppercase}
+.lang::before,.lang::after{content:'';flex:1;border-top:1px solid var(--ink)}
+.lang.first{margin-top:0}
+section.en{line-height:1.7}
+section.en .body p{text-align:left}
+h2.ent{font-size:23px;line-height:1.35;margin:0 0 8px;font-weight:700}
 footer{margin-top:40px;border-top:1px solid var(--line);color:var(--mut);font-size:12.5px;line-height:1.7}
 footer .wrap{padding-top:16px;padding-bottom:30px}
 @media (max-width:420px){body{font-size:16.5px}h1{font-size:24px}.wrap{padding:0 18px}table.kv td:last-child{white-space:normal}}
